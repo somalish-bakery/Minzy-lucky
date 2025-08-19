@@ -1,0 +1,136 @@
+.small{
+    text-align: center;
+
+ }
+
+.yoy{
+    display: block;
+}
+h1{
+  text-align: center;
+}
+button{
+  background-color: rgb(23, 147, 23);
+  border: none;
+  border-radius: 20px;
+  padding: 8px;
+  color: aliceblue;
+  margin-left:80% ;
+}
+section{
+  margin-left: 20px;
+  margin-right: 50px;
+        width: 100%;
+        background: white;
+        border-radius: 9px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1)
+}
+  .social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+  }
+  .social-icon:hover {
+    background-color: #333; /* Darker on hover */
+  }
+/* Medium screens: increase form width a bit */
+@media (min-width: 768px) {
+  .baby {
+    max-width: 450px;
+  }
+}
+
+/* Large screens: keep it centered but not too wide */
+@media (min-width: 1200px) {
+  .baby {
+    max-width: 500px;
+  }
+}
+style
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #116242, #109c69);
+    }
+    .login-card {
+      max-width: 400px;
+      width: 100%;
+    }
+    .form-control:focus {
+    border-color: #169634;       /* Bootstrap green */
+    box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25);
+  }
+  .social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+  }
+  .social-icon:hover {
+    background-color: #333; /* Darker on hover */
+  }
+  .navbar-toggler{
+    border: none;
+    font-size: 1.25rem;
+}
+.nav-link{
+    color: black;
+    font-weight: 500;
+    position: relative;
+}
+.nav-link:hover,.nav-link.active{
+    color: black;
+}
+@media (min-width:991px) {
+    .nav-link::before{
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%);
+        width: 0;
+        height: 2px;
+        background-color: rgb(22, 160, 43);
+        visibility: hidden;
+        transition: 0.3s ease-in-out;
+    }
+    .nav-link:hover::before, .nav-link.active::before{
+        width: 100%;
+        visibility: visible;
+    }
+}
+.header {
+  width: 100%;            
+  padding: 10px 20px;     
+  background-color: #1e3932;
+  color: #f1f1f1;
+  position: sticky;
+  top: 0;                 
+  z-index: 1000;          
+  align-items: center;
+}    
+.header p {
+  margin: 0;               
+  padding-left: 20px;     
+  flex: 1;                
+}
+
+
+

@@ -1,0 +1,240 @@
+
+.custom-navbar{
+    background-color:#008248;
+
+}
+.navbar-brand{
+padding-left: 1px;
+}
+
+
+.content{
+  padding: 16px;
+  background-color: #f3f1e7;
+}
+
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.sticky + .content {
+  padding-top: 102px;
+}
+.it{
+    color:#1e3932;
+    font-size: 50px;
+}
+span,a{
+    color: black;
+    text-decoration: none;
+   
+ 
+}
+.app a:hover {
+    text-decoration: underline;
+
+} 
+ .hero-left {
+      background-color: #f1ebdf; /* light beige */
+      padding: 50px;
+    }
+.hero-right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+.h1{
+  text-align: center;
+}
+.py-2{
+  width: 30%;
+}
+.jung{
+  text-align: center;
+}
+.col-lg-4{
+  text-align: center;
+}
+/* Style the tab */
+.tab {
+  overflow:hidden;
+  border: 1px #ccc;
+  background-color: #f1f8f6;
+   text-align: center;
+}
+
+/* Style the buttons that are used to open the tab content */
+.tab button {
+  background-color: inherit;
+  border: none;
+  outline: none;
+  cursor:pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+ 
+}
+.tablinks{
+  font-weight: bold;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #ccc;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color:#ccc;
+}
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+span{
+  color: goldenrod;
+}
+ .content-section {
+      background-color: #dce7df;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+    }
+    .content-section img {
+      max-width: 200px;
+      height: auto;
+    }
+     /* Green underline for active tab */
+    .nav-tabs .nav-link.active {
+      border: none;
+      border-bottom: 3px solid #006241; /* Starbucks green */
+      color: black;
+      background-color: transparent;
+    }
+    .nav-tabs .nav-link {
+      border: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: black;
+    }
+    /* Light green background for content */
+    .tab-content {
+      background-color: 
+#d4e9e2; /* Light green */
+
+    }
+    .text-center {
+    text-align: center !important;
+}
+.mb-3 {
+    margin-bottom: 1rem !important;
+}
+.img{
+   max-width: 100px;
+      height: auto;
+}
+.malis {
+    float: left;
+    margin-right: 10px;
+      width: 30%;
+      height: 60%;}
+
+.Cash{
+text-align: center; 
+}
+.Card{
+  background-color: #f3f1e7;
+}
+span{
+  color:goldenrod;
+}
+.delta{
+  width: 50%;
+  height: 50%;
+}
+.Keep{
+background-color:#d4e9e2;
+margin-right: 25px;
+margin-left: 25px;
+margin-top:20px ;
+margin-bottom: 20px;
+
+}
+.koop{
+  background-position-x:rgb(87, 76, 181) ;
+}
+section{
+  background-color: green;
+}
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+  }
+  .social-icon:hover {
+    background-color: #333; /* Darker on hover */
+  }
+  .navbar-toggler{
+    border: none;
+    font-size: 1.25rem;
+}
+.nav-link{
+    color: black;
+    font-weight: 500;
+    position: relative;
+}
+.nav-link:hover,.nav-link.active{
+    color: black;
+}
+@media (min-width:991px) {
+    .nav-link::before{
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%);
+        width: 0;
+        height: 2px;
+        background-color: rgb(22, 160, 43);
+        visibility: hidden;
+        transition: 0.3s ease-in-out;
+    }
+    .nav-link:hover::before, .nav-link.active::before{
+        width: 100%;
+        visibility: visible;
+    }
+}
+.header {
+  width: 100%;            
+  padding: 10px 20px;     
+  background-color: #1e3932;
+  color: #f1f1f1;
+  position: sticky;
+  top: 0;                 
+  z-index: 1000;          
+  align-items: center;
+}    
+.header p {
+  margin: 0;               
+  padding-left: 20px;     
+  flex: 1;                
+}
+
+
+
+   
